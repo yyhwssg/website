@@ -1,0 +1,10 @@
+"use client";
+import { useMemo,useState } from "react";
+import { applicationScenes } from "@/data/application-scenes";
+import { productCategories } from "@/data/product-categories";
+import { productSeries } from "@/data/product-series";
+import { getCatalogCopy } from "@/content/catalog-copy";
+import type { Locale,RobotProduct } from "@/types";
+import { CatalogProductCard } from "./catalog-product-card";
+export function BrandProducts({products,brandId,locale}:{products:RobotProduct[];brandId:string;locale:Locale}){const c=getCatalogCopy(locale),[q,setQ]=useState(""),[series,setSeries]=useState(""),[category,setCategory]=useState(""),[scene,setScene]=useState("");const filtered=useMemo(()=>products.filter(x=>x.brandId===brandId&&(!q||x.displayName.toLowerCase().includes(q.toLowerCase()))&&(!series||x.seriesId===series)&&(!category||x.categoryIds.includes(category))&&(!scene||x.sceneIds.includes(scene))),[products,brandId,q,series,category,scene]);return <div><div className="grid gap-3 border-y border-line py-5 md:grid-cols-4"><input aria-label={c.search} className="border border-line p-3" value={q} onChange={e=>setQ(e.target.value)} placeholder={c.searchPlaceholder}/><Select value={series} set={setSeries} label={c.series} items={productSeries.filter(x=>x.brandId===brandId).map(x=>[x.id,x.name])}/><Select value={category} set={setCategory} label={c.categories} items={productCategories.map(x=>[x.id,x.name[locale]])}/><Select value={scene} set={setScene} label={c.scenes} items={applicationScenes.map(x=>[x.id,x.name[locale]])}/></div><p className="mt-6 text-sm font-bold text-slate-500">{filtered.length} {c.results}</p><div className="mt-5 grid gap-7 md:grid-cols-2 xl:grid-cols-3">{filtered.map(x=><CatalogProductCard key={x.id} product={x} locale={locale}/>)}</div></div>}
+function Select({value,set,label,items}:{value:string;set:(x:string)=>void;label:string;items:[string,string][]}){return <select aria-label={label} className="border border-line p-3" value={value} onChange={e=>set(e.target.value)}><option value="">{label}: —</option>{items.map(x=><option key={x[0]} value={x[0]}>{x[1]}</option>)}</select>}

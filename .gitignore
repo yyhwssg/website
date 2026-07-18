@@ -2,6 +2,7 @@ node_modules
 .next
 playwright-report
 test-results
+work/
 .env*.local
 outputs/*.png
 *.tsbuildinfo

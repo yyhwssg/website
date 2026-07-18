@@ -4,16 +4,16 @@ import { Linkedin, Youtube } from "lucide-react";
 import { useState } from "react";
 import type { Dictionary } from "@/content/dictionaries";
 import { getBusinessContent } from "@/content/business-content";
+import { getCatalogCopy } from "@/content/catalog-copy";
 import type { Locale } from "@/types";
-import { categories } from "@/data/catalog";
 
 export function Footer({locale,d}:{locale:Locale;d:Dictionary}) {
-  const b=getBusinessContent(locale),[cookie,setCookie]=useState(false);
+  const b=getBusinessContent(locale),c=getCatalogCopy(locale),[cookie,setCookie]=useState(false);
   const services=[[b.nav.software,"software-development"],[b.nav.installation,"installation-service"],[d.nav.manufacturers,"for-manufacturers"],[d.nav.support,"support"],[d.nav.contact,"contact"]] as const;
   return <footer className="bg-ink text-white">
     <div className="shell grid gap-12 py-16 md:grid-cols-2 lg:grid-cols-5">
       <div className="lg:col-span-2"><div className="text-2xl font-bold">VTV <span className="text-[#6ba3ff]">Robotics</span></div><p className="mt-4 max-w-sm text-slate-300">{b.home.pillars[0][0]} · {b.software.kicker} · {b.installation.kicker}</p><p className="mt-3 text-xs text-slate-500">www.vtw-robotics.ai · {b.state.confirm}</p><div className="mt-7 flex gap-3"><span aria-label={d.footer.social} className="rounded border border-white/20 p-2"><Linkedin/></span><span className="rounded border border-white/20 p-2"><Youtube/></span></div></div>
-      <div><h2 className="mb-4 font-bold">{d.footer.products}</h2>{categories.slice(0,4).map(x=><Link key={x.slug} className="mb-2 block text-sm text-slate-300 hover:text-white" href={`/${locale}/robots/${x.slug}`}>{x.name[locale]}</Link>)}</div>
+      <div><h2 className="mb-4 font-bold">{d.footer.products}</h2>{[[c.brands,"brands"],[c.robots,"robots"],[c.applications,"applications"],[c.compare,"compare"]].map(([label,path])=><Link key={path} className="mb-2 block text-sm text-slate-300 hover:text-white" href={`/${locale}/${path}`}>{label}</Link>)}</div>
       <div><h2 className="mb-4 font-bold">Services</h2>{services.map(([label,path])=><Link key={path} className="mb-2 block text-sm text-slate-300 hover:text-white" href={`/${locale}/${path}`}>{label}</Link>)}</div>
       <div><h2 className="mb-4 font-bold">{d.footer.legal}</h2><Link className="mb-2 block text-sm text-slate-300" href={`/${locale}/about`}>{b.nav.company}</Link><Link className="mb-2 block text-sm text-slate-300" href={`/${locale}/impressum`}>Impressum</Link><Link className="mb-2 block text-sm text-slate-300" href={`/${locale}/datenschutz`}>Datenschutz</Link><button onClick={()=>setCookie(true)} className="text-left text-sm text-slate-300">Cookie-Einstellungen</button><p className="mt-5 text-sm text-slate-400">{d.common.infoPending}</p></div>
     </div>
