@@ -16,11 +16,11 @@ export const industries: Industry[] = [
   ["logistics","Logistik & Lager","Logistics & warehousing","物流与仓储","Planbare Materialflüsse bei schwankender Auslastung.","Predictable material flows under changing utilization.","在波动负载下保持可规划的物料流。",["logistics","cleaning"]],
   ["industry","Industrie","Industry","工业","Wiederholbare Aufgaben sicher in Prozesse integrieren.","Integrate repeatable tasks safely into operations.","将重复任务安全集成到生产流程。",["industrial","logistics"]],
   ["healthcare","Gesundheitswesen","Healthcare","医疗健康","Personal bei Transport- und Assistenzaufgaben entlasten.","Relieve staff from transport and support tasks.","减轻工作人员在运输和辅助任务上的负担。",["medical","service"]],
-  ["care","Pflege","Care","Unterstützung respektvoll in den Alltag einbinden.","Integrate support respectfully into daily care.","将辅助能力有尊严地融入日常照护。",["care","service"]],
-  ["hospitality","Hotellerie","Hospitality","Servicequalität über wechselnde Schichten stabilisieren.","Maintain service quality across changing shifts.","在轮班变化中保持稳定服务质量。",["service","cleaning"]],
-  ["retail","Einzelhandel","Retail","Kundenflächen sauber und Abläufe sichtbar halten.","Keep customer areas clean and operations visible.","保持顾客区域整洁和运营可见。",["cleaning","service"]],
-  ["office","Bürogebäude","Office buildings","Routineaufgaben außerhalb produktiver Zeiten organisieren.","Organize routine tasks outside productive hours.","在非办公时段组织日常任务。",["cleaning","service"]],
-  ["public","Öffentliche Einrichtungen","Public facilities","Zugängliche, nachvollziehbare Automatisierung planen.","Plan accessible and transparent automation.","规划可访问、可追踪的自动化。",["service","cleaning"]]
+  ["care","Pflege","Care","养老护理","Unterstützung respektvoll in den Alltag einbinden.","Integrate support respectfully into daily care.","将辅助能力有尊严地融入日常照护。",["care","service"]],
+  ["hospitality","Hotellerie","Hospitality","酒店","Servicequalität über wechselnde Schichten stabilisieren.","Maintain service quality across changing shifts.","在轮班变化中保持稳定服务质量。",["service","cleaning"]],
+  ["retail","Einzelhandel","Retail","零售","Kundenflächen sauber und Abläufe sichtbar halten.","Keep customer areas clean and operations visible.","保持顾客区域整洁和运营可见。",["cleaning","service"]],
+  ["office","Bürogebäude","Office buildings","办公楼","Routineaufgaben außerhalb produktiver Zeiten organisieren.","Organize routine tasks outside productive hours.","在非办公时段组织日常任务。",["cleaning","service"]],
+  ["public","Öffentliche Einrichtungen","Public facilities","公共机构","Zugängliche, nachvollziehbare Automatisierung planen.","Plan accessible and transparent automation.","规划可访问、可追踪的自动化。",["service","cleaning"]]
 ].map((x) => ({ id:x[0] as string, slug:x[0] as string, name:l(x[1] as string,x[2] as string,x[3] as string), description:l(x[4] as string,x[5] as string,x[6] as string), challenges:[l("Personalkapazität und Prozessstabilität","Staff capacity and process stability","人员能力与流程稳定性")], recommendedCategories:x[7] as string[], useCases:[l("Wiederkehrende Transporte und Routinen","Recurring transport and routines","重复运输与日常任务"),l("Dokumentierte Einführung im laufenden Betrieb","Documented rollout during operations","在持续运营中完成可记录的部署")] }));
 
 export const services: Service[] = [
