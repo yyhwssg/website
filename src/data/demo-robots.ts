@@ -18,4 +18,11 @@ export const demoRobots: Robot[] = raw.map(([slug,category,name,de,en,zh,industr
   features:[l("Projektbezogen konfigurierbar","Project-specific configuration","按项目配置"),l("Lokalisierung vorgesehen","Localization planned","规划本地化"),l("Servicekonzept vorgesehen","Service concept planned","规划服务方案")],
   specifications:[{label:l("Status","Status","状态"),value:l("Demonstrationsdaten","Demo data","演示数据")},{label:l("Technische Werte","Technical values","技术参数"),value:l("Vom Hersteller zu bestätigen","To be confirmed by manufacturer","待制造商确认")}],
   images:[],videos:[],documents:[],serviceOptions:["installation","training","after-sales"],demo:true,featured:i<6,status:"demo"
+  ,manufacturer:l("Nicht bestätigt","Not confirmed","未确认"),brand:l("Demonstrationsmarke","Demonstration brand","演示品牌"),model:l("Kein reales Modell","Not a real model","非真实型号"),primaryUse:l(de,en,zh),
+  interfaceCapabilities:[l("Schnittstellen nicht bestätigt","Interfaces not confirmed","接口能力未确认")],
+  certificationStatus:l("Nicht geprüft","Not reviewed","未审核"),salesRegions:l("Keine Verkaufsfreigabe","No sales approval","未获得销售确认"),
+  installationRequirements:[l("Erst nach Auswahl eines realen Produkts zu bewerten","Assess after a real product is selected","选择真实产品后评估")],
+  softwareCustomization:l("Abhängig von Herstellerzugriff","Subject to manufacturer access","取决于制造商接口权限"),
+  afterSalesModel:l("Für reales Produkt projektbezogen festzulegen","Define per project for a real product","真实产品需按项目确定"),
+  warranty:l("Keine – Demonstrationsdaten","None — demonstration data","无，仅为演示数据"),demoAvailable:false,quoteAvailable:false
 }));

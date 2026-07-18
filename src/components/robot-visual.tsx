@@ -1,21 +1,26 @@
-import { Bot, Cpu, ScanLine } from "lucide-react";
+import { ScanLine } from "lucide-react";
 
-export function RobotVisual({variant=0,label="Abstract demo robot illustration",compact=false}:{variant?:number;label?:string;compact?:boolean}) {
-  return <div role="img" aria-label={label} className={`relative overflow-hidden bg-[#eaf1f7] ${compact?"h-56":"min-h-[420px]"}`}>
-    <svg viewBox="0 0 800 560" className="absolute inset-0 h-full w-full" aria-hidden="true">
-      <defs><linearGradient id={`g${variant}`} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#155EEF"/><stop offset="1" stopColor="#67E8F9"/></linearGradient></defs>
-      <path d="M0 410 L800 250 L800 560 L0 560Z" fill="#d8e3ec"/>
-      <path d="M-50 140 L440 -80 L530 130 L50 350Z" fill={`url(#g${variant})`} opacity=".92"/>
-      <g transform={`translate(${430+(variant%3)*18} 125)`}>
-        <rect x="20" y="70" width="210" height="220" rx="24" fill="#071624"/>
-        <rect x="46" y="98" width="158" height="82" rx="15" fill="#132b40"/>
-        <circle cx="86" cy="139" r="16" fill="#67E8F9"/><circle cx="164" cy="139" r="16" fill="#67E8F9"/>
-        <rect x="56" y="210" width="138" height="12" rx="6" fill="#155EEF"/>
-        <path d="M0 290 H250 L222 365 H28Z" fill="#153047"/>
-        <circle cx="54" cy="364" r="28" fill="#071624"/><circle cx="196" cy="364" r="28" fill="#071624"/>
+export function RobotVisual({variant=0,label="Abstract industrial robot illustration",compact=false}:{variant?:number;label?:string;compact?:boolean}) {
+  const accent=["#155EEF","#0E7490","#2563EB","#1D4ED8"][variant%4];
+  return <div role="img" aria-label={label} className={`technical-grid relative overflow-hidden bg-[#E8EDF2] ${compact?"h-[290px]":"min-h-[500px]"}`}>
+    <svg viewBox="0 0 820 600" className="absolute inset-0 h-full w-full" aria-hidden="true">
+      <path d="M0 470 L820 330 L820 600 L0 600Z" fill="#CFD8E1"/>
+      <path d="M0 0H250L90 600H0Z" fill={accent}/>
+      <g transform={`translate(${420+(variant%3)*18} 92)`}>
+        <ellipse cx="118" cy="438" rx="185" ry="34" fill="#071624" opacity=".14"/>
+        <path d="M30 330H270L248 430H52Z" fill="#071624"/>
+        <rect x="50" y="208" width="200" height="142" rx="8" fill="#10283A"/>
+        <rect x="73" y="228" width="154" height="68" rx="4" fill="#071624"/>
+        <circle cx="103" cy="262" r="13" fill="#67E8F9"/><circle cx="197" cy="262" r="13" fill="#67E8F9"/>
+        <rect x="104" y="316" width="92" height="8" fill={accent}/>
+        <path d="M90 208V112H212V208" fill="#162F42"/>
+        <rect x="111" y="76" width="80" height="48" rx="4" fill="#071624"/>
+        <circle cx="151" cy="75" r="20" fill="#10283A"/><circle cx="151" cy="75" r="7" fill="#67E8F9"/>
+        <circle cx="83" cy="431" r="30" fill="#132A3D"/><circle cx="219" cy="431" r="30" fill="#132A3D"/>
       </g>
-      <g opacity=".65" stroke="#155EEF" fill="none"><path d="M70 80H280M70 110H220M610 60v90h110"/><circle cx="610" cy="60" r="8" fill="#155EEF"/></g>
+      <g fill="none" stroke={accent} strokeWidth="2" opacity=".6"><path d="M305 75H430M305 98H385"/><path d="M690 90v110h80"/><circle cx="690" cy="90" r="7" fill={accent}/></g>
+      <text x="292" y="540" fill="#5A6C7D" fontSize="13" fontFamily="Arial" letterSpacing="3">SYSTEM / FIELD / SERVICE</text>
     </svg>
-    <div className="absolute left-5 top-5 flex gap-2 text-blue"><Bot size={18}/><ScanLine size={18}/><Cpu size={18}/></div>
+    <div className="absolute left-5 top-5 flex items-center gap-2 border border-ink/15 bg-white/80 px-3 py-2 text-[11px] font-bold uppercase tracking-[.12em] text-ink"><ScanLine size={16} className="text-blue"/> Development visual · no product claim</div>
   </div>;
 }

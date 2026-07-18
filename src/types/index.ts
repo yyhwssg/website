@@ -19,6 +19,19 @@ export interface Robot {
   demo: boolean;
   featured: boolean;
   status: "demo" | "planned" | "available";
+  manufacturer: Localized;
+  brand: Localized;
+  model: Localized;
+  primaryUse: Localized;
+  interfaceCapabilities: Localized[];
+  certificationStatus: Localized;
+  salesRegions: Localized;
+  installationRequirements: Localized[];
+  softwareCustomization: Localized;
+  afterSalesModel: Localized;
+  warranty: Localized;
+  demoAvailable: boolean | null;
+  quoteAvailable: boolean | null;
 }
 
 export interface Industry {

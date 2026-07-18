@@ -12,3 +12,7 @@ The following owner-approved material is still required. No placeholder should b
 - Certifications, qualifications and authorization claims
 - Final privacy policy, Impressum and cookie-consent requirements
 - CRM, webhook, attachment storage and operational routing configuration
+- DNS, hosting, SSL, deployment ownership and monitoring for `www.vtw-robotics.ai`
+- Confirmed distinction between VTV employees, contracted field partners and manufacturer-delivered services
+- Approved countries/regions, service agreements, escalation owners and response targets
+- Manufacturer-authorized demo and quotation status for every real product
