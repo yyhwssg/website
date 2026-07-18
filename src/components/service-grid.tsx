@@ -1,0 +1,2 @@
+import type { Locale } from "@/types";import { services } from "@/data/catalog";
+export function ServiceGrid({locale}:{locale:Locale}){return <div className="grid gap-px overflow-hidden rounded-xl bg-line md:grid-cols-2"><>{services.map((s,i)=><article className="bg-white p-7" key={s.id}><span className="text-sm text-blue">0{i+1}</span><h2 className="mt-8 text-2xl font-bold">{s.title[locale]}</h2><p className="mt-3 text-slate-600">{s.description[locale]}</p><ul className="mt-5 text-sm"><li>— {s.deliverables[0][locale]}</li></ul></article>)}</></div>}

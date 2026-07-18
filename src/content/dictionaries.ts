@@ -1,0 +1,49 @@
+import type { Locale } from "@/types";
+
+const dictionaries = {
+  de: {
+    nav: { robots:"Roboter", industries:"Branchen", services:"Services", manufacturers:"Für Hersteller", support:"Support", about:"Über uns", contact:"Kontakt", consult:"Beratung anfragen", menu:"Menü öffnen", close:"Menü schließen" },
+    hero: { eyebrow:"China-Europe Robotics Industry Platform", title:"Robotik aus China. Erfolgreich in Europa.", text:"VTV Robotics verbindet innovative Robotikhersteller mit dem europäischen Markt und begleitet Projekte von der Auswahl bis zum lokalen After-Sales-Service.", primary:"Roboter entdecken", secondary:"Beratung vereinbaren" },
+    common: { demo:"Demo Product", details:"Details ansehen", inquiry:"Beratung anfragen", learn:"Mehr erfahren", all:"Alle ansehen", clear:"Filter zurücksetzen", noResults:"Keine passenden Demo-Produkte gefunden.", planned:"Im Aufbau", legal:"Vor Veröffentlichung rechtlich prüfen lassen.", infoPending:"Information wird ergänzt", search:"Roboter suchen", filter:"Filter", close:"Schließen", required:"Bitte füllen Sie alle Pflichtfelder korrekt aus.", success:"Vielen Dank. Ihre Anfrage wurde für die Bearbeitung erfasst.", error:"Die Anfrage konnte nicht gesendet werden." },
+    home: { businessEyebrow:"Leistung aus einer Hand", businessTitle:"Vom Produkt bis zum Betrieb in Europa", sales:"Robotikvertrieb & Projektlieferung", salesText:"Wir strukturieren Auswahl, Bewertung und Übergabe für konkrete betriebliche Aufgaben.", local:"Lokalisierung & After-Sales", localText:"Wir planen lokale Inbetriebnahme, Support und langfristige Serviceprozesse.", categories:"Robotik nach Aufgabe", categoriesText:"Acht Lösungsfelder für Unternehmen und öffentliche Einrichtungen.", featured:"Ausgewählte Demo-Roboter", featuredText:"Illustrative Produktprofile zur Darstellung der künftigen Plattformstruktur.", market:"Sechs Schritte in den europäischen Markt", industries:"Branchenlösungen", why:"Warum VTV Robotics", cta:"Planen Sie ein Robotikprojekt?", ctaText:"Sprechen Sie mit uns über Aufgabe, Umfeld und gewünschtes Betriebsmodell.", partner:"Partner werden" },
+    robots: { title:"Robotiklösungen für den professionellen Einsatz", text:"Vergleichen Sie Demo-Profile nach Kategorie, Branche und Aufgabe. Verbindliche Modelle und Spezifikationen werden nach Herstellerfreigabe ergänzt.", category:"Kategorie", industry:"Branche", function:"Funktion", all:"Alle" },
+    services: { title:"Services für Vertrieb, Einführung und Betrieb", text:"VTV Robotics plant eine durchgängige Servicekette für europäische Kunden und chinesische Hersteller." },
+    manufacturers: { title:"Mit Robotikprodukten in Europa Fuß fassen", text:"Ein strukturierter Markteintritt verbindet Positionierung, lokalisierte Unterlagen, Vertrieb, Lieferung und After-Sales.", form:"Kooperation anfragen" },
+    support: { title:"Support entlang des gesamten Lebenszyklus", text:"Von der Inbetriebnahme bis zur Fehleraufnahme: Serviceprozesse werden lokal und nachvollziehbar geplant.", form:"Serviceanfrage" },
+    about: { title:"Die Brücke für Robotik zwischen China und Europa", text:"VTV Robotics ist als Robotikplattform von Zhongde Technology positioniert. Das Angebot wird mit Fokus auf Vertrieb, Projektlieferung und After-Sales aufgebaut.", team:"Geplanter Teamaufbau", teamText:"Kapazitäten für sekundäre Entwicklung in China sowie Einsatz- und After-Sales-Unterstützung in Deutschland und Europa sind in Planung. Der tatsächliche Ausbau wird transparent aktualisiert." },
+    contact: { title:"Sprechen wir über Ihr Robotikvorhaben", text:"Beschreiben Sie kurz Aufgabe, Einsatzort und Zeitrahmen. Wir melden uns nach interner Prüfung.", form:"Anfrage senden" },
+    industries: { title:"Robotik für reale Arbeitsumgebungen", text:"Lösungsansätze nach betrieblichen Herausforderungen, Aufgaben und Einführungsprozess." },
+    footer: { products:"Robotik", company:"Unternehmen", legal:"Rechtliches", social:"Social Media (Platzhalter)", note:"China-Europe Robotics Industry Platform" }
+  },
+  en: {
+    nav: { robots:"Robots", industries:"Industries", services:"Services", manufacturers:"For manufacturers", support:"Support", about:"About", contact:"Contact", consult:"Request consultation", menu:"Open menu", close:"Close menu" },
+    hero: { eyebrow:"China-Europe Robotics Industry Platform", title:"Robotics from China. Ready for Europe.", text:"VTV Robotics connects innovative robotics manufacturers with the European market and supports projects from selection to local after-sales service.", primary:"Explore robots", secondary:"Book a consultation" },
+    common: { demo:"Demo Product", details:"View details", inquiry:"Request consultation", learn:"Learn more", all:"View all", clear:"Clear filters", noResults:"No matching demo products found.", planned:"In development", legal:"Legal review required before publication.", infoPending:"Information to be added", search:"Search robots", filter:"Filters", close:"Close", required:"Please complete all required fields correctly.", success:"Thank you. Your request has been recorded for review.", error:"The request could not be sent." },
+    home: { businessEyebrow:"End-to-end delivery", businessTitle:"From product selection to European operations", sales:"Robot sales & project delivery", salesText:"We structure selection, assessment and handover around concrete operational tasks.", local:"Localization & after-sales", localText:"We plan local commissioning, support and long-term service processes.", categories:"Robotics by task", categoriesText:"Eight solution areas for businesses and public organizations.", featured:"Selected demo robots", featuredText:"Illustrative product profiles showing the planned platform structure.", market:"Six steps into the European market", industries:"Industry solutions", why:"Why VTV Robotics", cta:"Planning a robotics project?", ctaText:"Tell us about the task, environment and preferred operating model.", partner:"Become a partner" },
+    robots: { title:"Robotics solutions for professional use", text:"Compare demo profiles by category, industry and task. Binding models and specifications will be added after manufacturer approval.", category:"Category", industry:"Industry", function:"Function", all:"All" },
+    services: { title:"Services for sales, rollout and operation", text:"VTV Robotics plans an end-to-end service chain for European customers and Chinese manufacturers." },
+    manufacturers: { title:"Bring robotics products to the European market", text:"A structured market entry combines positioning, localized materials, sales, delivery and after-sales.", form:"Request partnership" },
+    support: { title:"Support across the product lifecycle", text:"From commissioning to incident intake, service processes are planned locally and transparently.", form:"Service request" },
+    about: { title:"Connecting robotics between China and Europe", text:"VTV Robotics is positioned as a robotics platform of Zhongde Technology, built around sales, project delivery and after-sales.", team:"Planned team development", teamText:"Secondary development capacity in China and deployment and after-sales support in Germany and Europe are planned. Actual capacity will be updated transparently." },
+    contact: { title:"Let’s discuss your robotics project", text:"Briefly describe the task, location and timeframe. We will respond after an internal review.", form:"Send request" },
+    industries: { title:"Robotics for real work environments", text:"Solution approaches organized by operational challenges, tasks and implementation process." },
+    footer: { products:"Robotics", company:"Company", legal:"Legal", social:"Social media (placeholder)", note:"China-Europe Robotics Industry Platform" }
+  },
+  zh: {
+    nav: { robots:"机器人", industries:"行业", services:"服务", manufacturers:"面向制造商", support:"售后支持", about:"关于我们", contact:"联系我们", consult:"申请咨询", menu:"打开菜单", close:"关闭菜单" },
+    hero: { eyebrow:"中欧机器人产业服务平台", title:"中国机器人，欧洲落地", text:"VTV Robotics 连接创新机器人制造商与欧洲市场，从产品选型到本地售后，协助项目完成清晰、可执行的落地流程。", primary:"探索机器人", secondary:"预约咨询" },
+    common: { demo:"演示产品", details:"查看详情", inquiry:"申请咨询", learn:"了解更多", all:"查看全部", clear:"清除筛选", noResults:"没有符合条件的演示产品。", planned:"正在建设", legal:"发布前须完成法律审核。", infoPending:"信息待补充", search:"搜索机器人", filter:"筛选", close:"关闭", required:"请正确填写所有必填字段。", success:"感谢提交，您的申请已进入内部处理流程。", error:"申请发送失败。" },
+    home: { businessEyebrow:"端到端服务", businessTitle:"从产品选型到欧洲长期运营", sales:"机器人销售与项目交付", salesText:"围绕真实业务任务组织产品选型、项目评估、演示和采购交付。", local:"本地化与售后服务", localText:"规划本地部署、技术支持、维护和长期服务流程。", categories:"按任务选择机器人", categoriesText:"面向企业和公共机构的八类机器人解决方向。", featured:"精选演示机器人", featuredText:"用于展示未来平台结构的示例产品资料。", market:"进入欧洲市场的六个步骤", industries:"行业解决方案", why:"为什么选择 VTV Robotics", cta:"正在规划机器人项目？", ctaText:"告诉我们任务、环境和期望的运营方式。", partner:"成为合作伙伴" },
+    robots: { title:"面向专业场景的机器人解决方案", text:"可按类别、行业和功能比较演示产品。正式型号与参数将在获得制造商确认后补充。", category:"类别", industry:"行业", function:"功能", all:"全部" },
+    services: { title:"覆盖销售、交付与运营的服务", text:"VTV Robotics 为欧洲客户和中国制造商规划贯穿全流程的服务链。" },
+    manufacturers: { title:"帮助机器人产品进入欧洲市场", text:"结构化市场进入方案涵盖定位、资料本地化、销售、交付和售后服务。", form:"申请合作" },
+    support: { title:"覆盖产品全生命周期的支持", text:"从安装调试到故障受理，本地服务流程清晰可追踪。", form:"提交售后申请" },
+    about: { title:"连接中国与欧洲的机器人服务平台", text:"VTV Robotics 定位为中德科技旗下机器人产业服务平台，重点建设销售、项目交付与售后服务能力。", team:"团队建设规划", teamText:"中国二次开发能力，以及德国和欧洲的部署与售后支持能力正在规划建设中；实际进展将透明更新。" },
+    contact: { title:"聊聊您的机器人项目", text:"请简要说明任务、地点和时间计划，我们将在内部评估后与您联系。", form:"发送申请" },
+    industries: { title:"面向真实工作场景的机器人", text:"根据业务痛点、典型任务和实施流程组织解决方案。" },
+    footer: { products:"机器人", company:"公司", legal:"法律信息", social:"社交媒体（占位）", note:"中欧机器人产业服务平台" }
+  }
+} as const;
+
+export type Dictionary = (typeof dictionaries)[Locale];
+export function getDictionary(locale: Locale): Dictionary { return dictionaries[locale]; }

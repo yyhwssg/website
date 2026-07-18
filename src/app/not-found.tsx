@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <main className="grid min-h-screen place-items-center bg-mist p-6"><div className="max-w-xl text-center"><p className="eyebrow">404</p><h1 className="display mt-4">Page not found</h1><p className="lead mx-auto mt-6">Die angeforderte Seite ist nicht verfügbar. / The requested page is unavailable. / 页面不存在。</p><Link className="btn btn-primary mt-8 !w-auto" href="/de">VTV Robotics</Link></div></main>}

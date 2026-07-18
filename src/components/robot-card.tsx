@@ -1,0 +1,7 @@
+import Link from "next/link";
+import { ArrowUpRight, Check } from "lucide-react";
+import type { Robot, Locale } from "@/types";
+import type { Dictionary } from "@/content/dictionaries";
+import { categories } from "@/data/catalog";
+import { RobotVisual } from "./robot-visual";
+export function RobotCard({robot,locale,d}:{robot:Robot;locale:Locale;d:Dictionary}) { const cat=categories.find(x=>x.slug===robot.category); return <article className="card flex h-full flex-col"><RobotVisual compact variant={Number(robot.id.replace(/\D/g,""))||0} label={`${robot.name[locale]} demo illustration`}/><div className="flex flex-1 flex-col p-6"><div className="flex items-center justify-between gap-2"><span className="eyebrow">{cat?.name[locale]}</span><span className="tag">{d.common.demo}</span></div><h3 className="mt-3 text-2xl font-bold tracking-tight">{robot.name[locale]}</h3><p className="mt-3 text-sm leading-6 text-slate-600">{robot.shortDescription[locale]}</p><ul className="mt-4 space-y-2 text-sm">{robot.features.slice(0,3).map(x=><li key={x[locale]} className="flex gap-2"><Check size={16} className="mt-0.5 shrink-0 text-blue"/>{x[locale]}</li>)}</ul><div className="mt-auto grid gap-2 pt-6 sm:grid-cols-2"><Link className="btn btn-primary text-sm" href={`/${locale}/robots/${robot.slug}`}>{d.common.details}<ArrowUpRight size={16}/></Link><Link className="btn btn-secondary text-sm" href={`/${locale}/contact?robot=${robot.slug}`}>{d.common.inquiry}</Link></div></div></article> }
