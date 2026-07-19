@@ -14,7 +14,7 @@ const raw=[
   ["orion-service","orionstar","OrionStar Service Demo Series",["reception"],["shopping-retail","office-public"]],
   ["ubtech-humanoid","ubtech","UBTECH Humanoid Demo Series",["humanoid"],["industry-manufacturing","research-education"]],
   ["ubtech-care","ubtech","UBTECH Care Demo Series",["reception","medical"],["elderly-care"]],
-  ["vtv-mobile","vtv-selected","VTV Mobile Robotics Demo",["amr","medical","delivery"],["logistics-warehouse","healthcare","hotel"]],
-  ["vtv-inspection","vtv-selected","VTV Inspection Demo",["inspection"],["inspection-security","industry-manufacturing"]]
+  ["vtw-mobile","vtw-selected","VTW Mobile Robotics Demo",["amr","medical","delivery"],["logistics-warehouse","healthcare","hotel"]],
+  ["vtw-inspection","vtw-selected","VTW Inspection Demo",["inspection"],["inspection-security","industry-manufacturing"]]
 ] as const;
 export const productSeries:ProductSeries[]=raw.map(([id,brandId,name,categories,scenes])=>({id,slug:id,brandId,name,description:l(`${name} – Demo-Serie, Modell- und Produktstatus offen.`,`${name} — demo series; model and product status pending.`,`${name}，演示系列，型号与产品状态待确认。`),categoryIds:[...categories],sceneIds:[...scenes],demo:true,verified:false}));

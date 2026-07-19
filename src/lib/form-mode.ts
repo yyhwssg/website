@@ -1,0 +1,3 @@
+export type FormMode="disabled"|"demo"|"production";
+export function getFormMode():FormMode{const value=process.env.FORM_MODE||process.env.NEXT_PUBLIC_FORM_MODE||"disabled";return value==="demo"||value==="production"?value:"disabled"}
+export function canProcessForm(){const mode=getFormMode(),provider=process.env.LEAD_PROVIDER||"console";if(mode==="disabled")return {ok:false as const,status:503,error:"Contact function is disabled while integration is configured"};if(mode==="production"&&provider==="console")return {ok:false as const,status:503,error:"Production form mode requires a configured production provider"};return {ok:true as const,mode}}

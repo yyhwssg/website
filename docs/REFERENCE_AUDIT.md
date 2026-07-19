@@ -29,7 +29,7 @@ Audited on 2026-07-18 using the public page at `https://www.ef-robotics.de/reini
 
 - EF Robotics logo, black/pink brand system, typography files, photographs, robot names, product specifications, company addresses, social profiles, copy, customer references and legal text.
 
-## VTV improvements
+## VTW improvements
 
 - Shift from a single catalogue toward two explicit commercial tracks: robot sales/project delivery and Europe localization/after-sales.
 - Add category, industry, task filters, honest Demo labels and manufacturer-focused market-entry services.

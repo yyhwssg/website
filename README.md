@@ -1,4 +1,4 @@
-# VTV Robotics
+# VTW Robotics
 
 Multilingual B2B website for robot sales, software adaptation, system integration, European field deployment, after-sales coordination and China-Europe manufacturer cooperation.
 
@@ -25,7 +25,10 @@ npm run build
 
 - `/{locale}` home
 - `/{locale}/robots` catalogue with filters
-- `/{locale}/robots/{category-or-product}` category or product detail
+- `/{locale}/brands` and `/{locale}/brands/{brandSlug}`
+- `/{locale}/applications` and `/{locale}/applications/{sceneSlug}`
+- `/{locale}/robots/{productSlug}` product detail
+- `/{locale}/compare` and `/{locale}/search`
 - `/{locale}/industries` and `/{locale}/industries/{slug}`
 - `/{locale}/software-development` software adaptation and integration boundaries
 - `/{locale}/installation-service` European field deployment and service model
@@ -33,4 +36,4 @@ npm run build
 - `/{locale}/impressum`, `/datenschutz`
 - `POST /api/leads`, `POST /api/support`
 
-All robots are explicitly marked non-orderable demonstration data. Company details, product specifications, operational capacities and legal content remain unconfirmed; see `docs/CONTENT_GAPS.md`. The formal domain is `https://www.vtw-robotics.ai`, but deployment, DNS and SSL have not been verified from this workspace. Production deployment guidance is in `docs/DEPLOYMENT.md` and the truthful form status is in `docs/LEAD_AND_SUPPORT_FLOW.md`.
+All robots are explicitly marked non-orderable demonstration data. `INTERNAL_DEMO=true` keeps pages noindex/nofollow and blocks crawlers. Forms default to `FORM_MODE=disabled` and `NEXT_PUBLIC_FORM_MODE=disabled`; no data is stored or forwarded. Company details, product specifications, operational capacities and legal content remain unconfirmed; see `docs/CONTENT_GAPS.md`.

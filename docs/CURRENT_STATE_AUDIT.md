@@ -1,4 +1,4 @@
-# VTV Robotics current-state audit
+# VTW Robotics current-state audit
 
 Audit date: 2026-07-18. Baseline commit: `ec6e3d5`.
 
@@ -29,7 +29,7 @@ Audit date: 2026-07-18. Baseline commit: `ec6e3d5`.
 - Many page-specific texts are embedded in components and mix languages, despite the dictionary layer.
 - Product data lacks vendor, brand, model, certification, region, interface/SDK, installation, warranty and service-mode fields needed for real onboarding.
 - Demo CTAs can be mistaken for commercially available stock unless the non-purchasable development status is repeated at catalogue and product level.
-- Some statements such as “local support” or “planned local contact” are too compressed to explain whether VTV, a partner or the manufacturer performs the work.
+- Some statements such as “local support” or “planned local contact” are too compressed to explain whether VTW, a partner or the manufacturer performs the work.
 
 ### P2: later platform work
 

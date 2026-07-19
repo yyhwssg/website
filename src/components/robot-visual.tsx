@@ -1,7 +1,9 @@
 import { ScanLine } from "lucide-react";
+import { getCatalogCopy } from "@/content/catalog-copy";
+import type { Locale } from "@/types";
 
-export function RobotVisual({variant=0,label="Abstract industrial robot illustration",compact=false}:{variant?:number;label?:string;compact?:boolean}) {
-  const accent=["#155EEF","#0E7490","#2563EB","#1D4ED8"][variant%4];
+export function RobotVisual({variant=0,label,compact=false,locale}:{variant?:number;label?:string;compact?:boolean;locale:Locale}) {
+  const c=getCatalogCopy(locale),accent=["#155EEF","#0E7490","#2563EB","#1D4ED8"][variant%4];
   return <div role="img" aria-label={label} className={`technical-grid relative overflow-hidden bg-[#E8EDF2] ${compact?"h-[290px]":"min-h-[500px]"}`}>
     <svg viewBox="0 0 820 600" className="absolute inset-0 h-full w-full" aria-hidden="true">
       <path d="M0 470 L820 330 L820 600 L0 600Z" fill="#CFD8E1"/>
@@ -21,6 +23,6 @@ export function RobotVisual({variant=0,label="Abstract industrial robot illustra
       <g fill="none" stroke={accent} strokeWidth="2" opacity=".6"><path d="M305 75H430M305 98H385"/><path d="M690 90v110h80"/><circle cx="690" cy="90" r="7" fill={accent}/></g>
       <text x="292" y="540" fill="#5A6C7D" fontSize="13" fontFamily="Arial" letterSpacing="3">SYSTEM / FIELD / SERVICE</text>
     </svg>
-    <div className="absolute left-5 top-5 flex items-center gap-2 border border-ink/15 bg-white/80 px-3 py-2 text-[11px] font-bold uppercase tracking-[.12em] text-ink"><ScanLine size={16} className="text-blue"/> Development visual · no product claim</div>
+    <div className="absolute left-5 right-5 top-5 flex max-w-max items-start gap-2 border border-ink/15 bg-white/80 px-3 py-2 text-[11px] font-bold uppercase leading-4 tracking-[.12em] text-ink"><ScanLine size={16} className="mt-px shrink-0 text-blue"/><span>{c.demoVisual} · {c.noProductClaim}</span></div>
   </div>;
 }

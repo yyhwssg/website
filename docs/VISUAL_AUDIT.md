@@ -11,7 +11,7 @@ The EF Robotics category page was reviewed only for layout, rhythm, navigation a
 - Dense desktop navigation that collapses clearly on mobile.
 - Strong contrast between page bands and a deep, information-rich footer.
 
-### First-version VTV issues
+### First-version VTW issues
 
 - The hero is clean but reads as a technology-platform concept, not a deployable robotics offer.
 - The illustrated robot is friendly and generic; it lacks industrial scale and solution context.
